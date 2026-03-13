@@ -14,3 +14,104 @@ Prestartup times for custom nodes:
 [2026-03-13 18:56:43.486]    0.0 seconds: E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\comfyui-easy-use
 [2026-03-13 18:56:43.486]    3.7 seconds: E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\ComfyUI-Manager-main
 [2026-03-13 18:56:43.486] 
+[2026-03-13 18:56:51.281] Found comfy_kitchen backend cuda: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['apply_rope', 'apply_rope1', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'scaled_mm_nvfp4']}
+[2026-03-13 18:56:51.281] Found comfy_kitchen backend eager: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['apply_rope', 'apply_rope1', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'scaled_mm_nvfp4']}
+[2026-03-13 18:56:51.281] Found comfy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
+[2026-03-13 18:56:51.304] Checkpoint files will always be loaded safely.
+[2026-03-13 18:56:51.536] Total VRAM 8192 MB, total RAM 16312 MB
+[2026-03-13 18:56:51.536] pytorch version: 2.10.0+cu130
+[2026-03-13 18:56:51.537] Set vram state to: NORMAL_VRAM
+[2026-03-13 18:56:51.538] Device: cuda:0 NVIDIA GeForce RTX 2070 : cudaMallocAsync
+[2026-03-13 18:56:51.563] Using async weight offloading with 2 streams
+[2026-03-13 18:56:51.564] Enabled pinned memory 7340.0
+[2026-03-13 18:56:51.571] working around nvidia conv3d memory bug.
+[2026-03-13 18:56:52.169] Using pytorch attention
+[2026-03-13 18:56:58.385] DynamicVRAM support detected and enabled
+[2026-03-13 18:56:58.386] Python version: 3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]
+[2026-03-13 18:56:58.386] ComfyUI version: 0.16.4
+[2026-03-13 18:56:58.386] comfy-aimdo version: 0.2.9
+[2026-03-13 18:56:58.387] comfy-kitchen version: 0.2.7
+[2026-03-13 18:56:58.407] ComfyUI frontend version: 1.39.19
+[2026-03-13 18:56:58.409] [Prompt Server] web root: E:\pixel\ComfyUI_windows_portable\python_embeded\Lib\site-packages\comfyui_frontend_package\static
+[2026-03-13 18:56:58.410] Asset seeder disabled
+[2026-03-13 18:57:04.839] [34m[ComfyUI-Easy-Use] server: [0mv1.3.4 [92mLoaded[0m
+[2026-03-13 18:57:04.845] [34m[ComfyUI-Easy-Use] web root: [0mE:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\comfyui-easy-use\web_version/v2 [92mLoaded[0m
+[2026-03-13 18:57:04.880] ### Loading: ComfyUI-Manager (V3.39.1)
+[2026-03-13 18:57:04.881] [ComfyUI-Manager] network_mode: public
+[2026-03-13 18:57:04.882] [ComfyUI-Manager] ComfyUI per-queue preview override detected (PR #11261). Manager's preview method feature is disabled. Use ComfyUI's --preview-method CLI option or 'Settings > Execution > Live preview method'.
+[2026-03-13 18:57:05.117] ### ComfyUI Version: v0.16.4-12-g9642e440 | Released on '2026-03-11'
+[2026-03-13 18:57:05.169] (pysssss:WD14Tagger) [DEBUG] Available ORT providers: AzureExecutionProvider, CPUExecutionProvider
+[2026-03-13 18:57:05.176] (pysssss:WD14Tagger) [DEBUG] Using ORT providers: CUDAExecutionProvider, CPUExecutionProvider
+[2026-03-13 18:57:05.445] [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/alter-list.json
+[2026-03-13 18:57:05.538] [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/github-stats.json
+[2026-03-13 18:57:05.562] [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/model-list.json
+[2026-03-13 18:57:05.668] [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/extension-node-map.json
+[2026-03-13 18:57:05.754] [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/custom-node-list.json
+[2026-03-13 18:57:07.047] [92m[tinyterraNodes] [32mLoaded[0m
+[2026-03-13 18:57:07.188] 
+[2026-03-13 18:57:07.190] [92m[rgthree-comfy] Loaded 48 exciting nodes. 🎉[0m
+[2026-03-13 18:57:07.191] 
+[2026-03-13 18:57:07.191] [33m[rgthree-comfy] ComfyUI's new Node 2.0 rendering may be incompatible with some rgthree-comfy nodes and features, breaking some rendering as well as losing the ability to access a node's properties (a vital part of many nodes). It also appears to run MUCH more slowly spiking CPU usage and causing jankiness and unresponsiveness, especially with large workflows. Personally I am not planning to use the new Nodes 2.0 and, unfortunately, am not able to invest the time to investigate and overhaul rgthree-comfy where needed. If you have issues when Nodes 2.0 is enabled, I'd urge you to switch it off as well and join me in hoping ComfyUI is not planning to deprecate the existing, stable canvas rendering all together.
+[0m
+[2026-03-13 18:57:10.062] [34mWAS Node Suite: [0mOpenCV Python FFMPEG support is enabled[0m
+[2026-03-13 18:57:10.062] [34mWAS Node Suite [93mWarning: [0m`ffmpeg_bin_path` is not set in `E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\was-ns\was_suite_config.json` config file. Will attempt to use system ffmpeg binaries if available.[0m
+[2026-03-13 18:57:10.580] FETCH ComfyRegistry Data: 5/130
+[2026-03-13 18:57:10.763] [34mWAS Node Suite: [0mFinished.[0m [32mLoaded[0m [0m220[0m [32mnodes successfully.[0m
+[2026-03-13 18:57:10.763] 
+	[3m[93m"Art is the most powerful tool we have to connect with the world and express our individuality."[0m[3m - Unknown[0m
+[2026-03-13 18:57:10.766] 
+[2026-03-13 18:57:10.771] 
+Import times for custom nodes:
+[2026-03-13 18:57:10.771]    0.0 seconds: E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\comfy-alpha_outline-magick
+[2026-03-13 18:57:10.772]    0.0 seconds: E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\websocket_image_save.py
+[2026-03-13 18:57:10.772]    0.0 seconds: E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\comfy-pixel-snapper-node
+[2026-03-13 18:57:10.772]    0.0 seconds: E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\comfyui-wd14-tagger
+[2026-03-13 18:57:10.772]    0.0 seconds: E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\ComfyUI-spritefusion-pixel-snapper-main
+[2026-03-13 18:57:10.772]    0.0 seconds: E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\onebuttonprompt
+[2026-03-13 18:57:10.773]    0.1 seconds: E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\rgthree-comfy
+[2026-03-13 18:57:10.773]    0.1 seconds: E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\comfyui_ipadapter_plus
+[2026-03-13 18:57:10.773]    0.2 seconds: E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\comfyui_tinyterranodes
+[2026-03-13 18:57:10.773]    0.3 seconds: E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\ComfyUI-Manager-main
+[2026-03-13 18:57:10.773]    1.7 seconds: E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\comfyui_smznodes
+[2026-03-13 18:57:10.774]    3.6 seconds: E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\was-ns
+[2026-03-13 18:57:10.774]    4.4 seconds: E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\comfyui-easy-use
+[2026-03-13 18:57:10.774] 
+[2026-03-13 18:57:10.805] Context impl SQLiteImpl.
+[2026-03-13 18:57:10.806] Will assume non-transactional DDL.
+[2026-03-13 18:57:11.194] Starting server
+
+[2026-03-13 18:57:11.197] To see the GUI go to: http://127.0.0.1:8188
+[2026-03-13 18:57:12.541] [DEPRECATION WARNING] Detected import of deprecated legacy API: /scripts/ui.js. This is likely caused by a custom node extension using outdated APIs. Please update your extensions or contact the extension author for an updated version.
+[2026-03-13 18:57:12.543] [DEPRECATION WARNING] Detected import of deprecated legacy API: /extensions/core/groupNode.js. This is likely caused by a custom node extension using outdated APIs. Please update your extensions or contact the extension author for an updated version.
+[2026-03-13 18:57:12.548] [DEPRECATION WARNING] Detected import of deprecated legacy API: /extensions/core/widgetInputs.js. This is likely caused by a custom node extension using outdated APIs. Please update your extensions or contact the extension author for an updated version.
+[2026-03-13 18:57:13.566] [DEPRECATION WARNING] Detected import of deprecated legacy API: /scripts/ui/components/buttonGroup.js. This is likely caused by a custom node extension using outdated APIs. Please update your extensions or contact the extension author for an updated version.
+[2026-03-13 18:57:13.577] [DEPRECATION WARNING] Detected import of deprecated legacy API: /scripts/ui/components/button.js. This is likely caused by a custom node extension using outdated APIs. Please update your extensions or contact the extension author for an updated version.
+[2026-03-13 18:57:15.088] FETCH ComfyRegistry Data: 10/130
+[2026-03-13 18:57:19.669] FETCH ComfyRegistry Data: 15/130
+[2026-03-13 18:57:24.462] FETCH ComfyRegistry Data: 20/130
+[2026-03-13 18:57:29.053] FETCH ComfyRegistry Data: 25/130
+[2026-03-13 18:57:33.424] FETCH ComfyRegistry Data: 30/130
+[2026-03-13 18:57:37.741] FETCH ComfyRegistry Data: 35/130
+[2026-03-13 18:57:42.147] FETCH ComfyRegistry Data: 40/130
+[2026-03-13 18:57:46.876] FETCH ComfyRegistry Data: 45/130
+[2026-03-13 18:57:51.424] FETCH ComfyRegistry Data: 50/130
+[2026-03-13 18:57:55.701] FETCH ComfyRegistry Data: 55/130
+[2026-03-13 18:57:59.994] FETCH ComfyRegistry Data: 60/130
+[2026-03-13 18:58:04.315] FETCH ComfyRegistry Data: 65/130
+[2026-03-13 18:58:08.982] FETCH ComfyRegistry Data: 70/130
+[2026-03-13 18:58:13.410] FETCH ComfyRegistry Data: 75/130
+[2026-03-13 18:58:17.691] FETCH ComfyRegistry Data: 80/130
+[2026-03-13 18:58:22.686] FETCH ComfyRegistry Data: 85/130
+[2026-03-13 18:58:27.262] FETCH ComfyRegistry Data: 90/130
+[2026-03-13 18:58:32.011] FETCH ComfyRegistry Data: 95/130
+[2026-03-13 18:58:36.642] FETCH ComfyRegistry Data: 100/130
+[2026-03-13 18:58:41.563] FETCH ComfyRegistry Data: 105/130
+[2026-03-13 18:58:46.734] FETCH ComfyRegistry Data: 110/130
+[2026-03-13 18:58:51.214] FETCH ComfyRegistry Data: 115/130
+[2026-03-13 18:58:56.202] FETCH ComfyRegistry Data: 120/130
+[2026-03-13 18:59:01.575] FETCH ComfyRegistry Data: 125/130
+[2026-03-13 18:59:06.795] FETCH ComfyRegistry Data: 130/130
+[2026-03-13 18:59:07.295] FETCH ComfyRegistry Data [DONE]
+[2026-03-13 18:59:07.562] [ComfyUI-Manager] default cache updated: https://api.comfy.org/nodes
+[2026-03-13 18:59:07.595] FETCH DATA from: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/custom-node-list.json [DONE]
+[2026-03-13 18:59:08.237] [ComfyUI-Manager] All startup tasks have been completed.
