@@ -1,0 +1,16 @@
+## ComfyUI-Manager: installing dependencies done.
+[2026-03-13 18:56:42.109] ** ComfyUI startup time: 2026-03-13 18:56:42.109
+[2026-03-13 18:56:42.109] ** Platform: Windows
+[2026-03-13 18:56:42.110] ** Python version: 3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]
+[2026-03-13 18:56:42.110] ** Python executable: E:\pixel\ComfyUI_windows_portable\python_embeded\python.exe
+[2026-03-13 18:56:42.111] ** ComfyUI Path: E:\pixel\ComfyUI_windows_portable\ComfyUI
+[2026-03-13 18:56:42.111] ** ComfyUI Base Folder Path: E:\pixel\ComfyUI_windows_portable\ComfyUI
+[2026-03-13 18:56:42.112] ** User directory: E:\pixel\ComfyUI_windows_portable\ComfyUI\user
+[2026-03-13 18:56:42.112] ** ComfyUI-Manager config path: E:\pixel\ComfyUI_windows_portable\ComfyUI\user\__manager\config.ini
+[2026-03-13 18:56:42.113] ** Log path: E:\pixel\ComfyUI_windows_portable\ComfyUI\user\comfyui.log
+
+Prestartup times for custom nodes:
+[2026-03-13 18:56:43.486]    0.0 seconds: E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\rgthree-comfy
+[2026-03-13 18:56:43.486]    0.0 seconds: E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\comfyui-easy-use
+[2026-03-13 18:56:43.486]    3.7 seconds: E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\ComfyUI-Manager-main
+[2026-03-13 18:56:43.486] 

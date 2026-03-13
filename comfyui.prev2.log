@@ -1,0 +1,137 @@
+## ComfyUI-Manager: installing dependencies done.
+[2026-03-12 19:28:49.959] ** ComfyUI startup time: 2026-03-12 19:28:49.959
+[2026-03-12 19:28:49.960] ** Platform: Windows
+[2026-03-12 19:28:49.960] ** Python version: 3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]
+[2026-03-12 19:28:49.961] ** Python executable: E:\pixel\ComfyUI_windows_portable\python_embeded\python.exe
+[2026-03-12 19:28:49.961] ** ComfyUI Path: E:\pixel\ComfyUI_windows_portable\ComfyUI
+[2026-03-12 19:28:49.961] ** ComfyUI Base Folder Path: E:\pixel\ComfyUI_windows_portable\ComfyUI
+[2026-03-12 19:28:49.962] ** User directory: E:\pixel\ComfyUI_windows_portable\ComfyUI\user
+[2026-03-12 19:28:49.962] ** ComfyUI-Manager config path: E:\pixel\ComfyUI_windows_portable\ComfyUI\user\__manager\config.ini
+[2026-03-12 19:28:49.963] ** Log path: E:\pixel\ComfyUI_windows_portable\ComfyUI\user\comfyui.log
+[2026-03-12 19:28:50.621] 
+#######################################################################
+[2026-03-12 19:28:50.621] [ComfyUI-Manager] Starting dependency installation/(de)activation for the extension
+[2026-03-12 19:28:50.621] 
+[2026-03-12 19:28:50.622] [SKIP] Downgrading pip package isn't allowed: fairscale (cur=0.4.13)
+[2026-03-12 19:28:50.622] 
+## ComfyUI-Manager: EXECUTE => ['E:\\pixel\\ComfyUI_windows_portable\\python_embeded\\python.exe', '-s', '-m', 'pip', 'install', 'git+https://github.com/ltdrdata/img2texture.git']
+[2026-03-12 19:28:50.622] 
+## Execute management script for 'E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\was-ns'
+[2026-03-12 19:28:51.724]  Collecting git+https://github.com/ltdrdata/img2texture.git
+[2026-03-12 19:28:51.725]    Cloning https://github.com/ltdrdata/img2texture.git to c:\users\administrator\appdata\local\temp\pip-req-build-dna39gya
+[2026-03-12 19:28:51.726] [!]   Running command git clone --filter=blob:none --quiet https://github.com/ltdrdata/img2texture.git 'C:\Users\Administrator\AppData\Local\Temp\pip-req-build-dna39gya'
+[2026-03-12 19:28:51.755]    Resolved https://github.com/ltdrdata/img2texture.git to commit d6159abea44a0b2cf77454d3d46962c8b21eb9d3
+[2026-03-12 19:28:54.126]    Installing build dependencies: started
+[2026-03-12 19:28:54.162]    Installing build dependencies: finished with status 'done'
+[2026-03-12 19:28:58.273]    Getting requirements to build wheel: started
+[2026-03-12 19:28:58.274]    Getting requirements to build wheel: finished with status 'done'
+[2026-03-12 19:28:58.838]    Preparing metadata (pyproject.toml): started
+[2026-03-12 19:28:58.840]    Preparing metadata (pyproject.toml): finished with status 'done'
+[2026-03-12 19:28:59.379]   Building wheels for collected packages: img2texture
+[2026-03-12 19:28:59.388]    Building wheel for img2texture (pyproject.toml): started
+[2026-03-12 19:28:59.390]    Building wheel for img2texture (pyproject.toml): finished with status 'done'
+[2026-03-12 19:29:00.091]    Created wheel for img2texture: filename=img2texture-1.0.6-py3-none-any.whl size=8531 sha256=148720b47904918bcad2d240d304e580ee3380361d74a81bdb9ac698e22dc01a
+[2026-03-12 19:29:00.094]    Stored in directory: C:\Users\Administrator\AppData\Local\Temp\pip-ephem-wheel-cache-sbjz7_iq\wheels\31\a2\6e\2228a521e0c5ea066212518ef3c5bd71585157edbd657d680d
+[2026-03-12 19:29:00.094]  Successfully built img2texture
+[2026-03-12 19:29:00.098]  Installing collected packages: img2texture
+[2026-03-12 19:29:00.420] [!]   WARNING: The script img2texture.exe is installed in 'E:\pixel\ComfyUI_windows_portable\python_embeded\Scripts' which is not on PATH.
+[2026-03-12 19:29:00.443] [!]   Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+[2026-03-12 19:29:00.444]  Successfully installed img2texture-1.0.6
+[2026-03-12 19:29:00.470] [!] 
+[2026-03-12 19:29:00.482] [!] [notice] A new release of pip is available: 25.3 -> 26.0.1
+[2026-03-12 19:29:00.484] [!] [notice] To update, run: python.exe -m pip install --upgrade pip
+[2026-03-12 19:29:00.485] 
+## ComfyUI-Manager: EXECUTE => ['E:\\pixel\\ComfyUI_windows_portable\\python_embeded\\python.exe', '-s', '-m', 'pip', 'install', 'git+https://github.com/ltdrdata/cstr']
+[2026-03-12 19:29:00.676] 
+## Execute management script for 'E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\was-ns'
+[2026-03-12 19:29:01.563]  Collecting git+https://github.com/ltdrdata/cstr
+[2026-03-12 19:29:01.564]    Cloning https://github.com/ltdrdata/cstr to c:\users\administrator\appdata\local\temp\pip-req-build-hbhesqdi
+[2026-03-12 19:29:01.565] [!]   Running command git clone --filter=blob:none --quiet https://github.com/ltdrdata/cstr 'C:\Users\Administrator\AppData\Local\Temp\pip-req-build-hbhesqdi'
+[2026-03-12 19:29:01.595]    Resolved https://github.com/ltdrdata/cstr to commit 0520c29a18a7a869a6e5983861d6f7a4c86f8e9b
+[2026-03-12 19:29:03.711]    Installing build dependencies: started
+[2026-03-12 19:29:03.750]    Installing build dependencies: finished with status 'done'
+[2026-03-12 19:29:06.118]    Getting requirements to build wheel: started
+[2026-03-12 19:29:06.119]    Getting requirements to build wheel: finished with status 'done'
+[2026-03-12 19:29:06.624]    Preparing metadata (pyproject.toml): started
+[2026-03-12 19:29:06.627]    Preparing metadata (pyproject.toml): finished with status 'done'
+[2026-03-12 19:29:07.160]  Building wheels for collected packages: cstr
+[2026-03-12 19:29:07.164]    Building wheel for cstr (pyproject.toml): started
+[2026-03-12 19:29:07.166]    Building wheel for cstr (pyproject.toml): finished with status 'done'
+[2026-03-12 19:29:07.877]    Created wheel for cstr: filename=cstr-0.1.0-py3-none-any.whl size=2906 sha256=b949468ec04e378c00f83a96e6979fe13ac087fc76e3eec15090695ed87fea88
+[2026-03-12 19:29:07.879]    Stored in directory: C:\Users\Administrator\AppData\Local\Temp\pip-ephem-wheel-cache-0tja1fmc\wheels\ed\18\50\de03949bd1b1aad187934a87c3a148579463ff718b7b3e37f7
+[2026-03-12 19:29:07.879]  Successfully built cstr
+[2026-03-12 19:29:07.882]  Installing collected packages: cstr
+[2026-03-12 19:29:08.201]  Successfully installed cstr-0.1.0
+[2026-03-12 19:29:08.241] [!] 
+[2026-03-12 19:29:08.253] [!] [notice] A new release of pip is available: 25.3 -> 26.0.1
+[2026-03-12 19:29:08.254] [!] [notice] To update, run: python.exe -m pip install --upgrade pip
+[2026-03-12 19:29:08.255] [SKIP] Downgrading pip package isn't allowed: numba (cur=0.63.1)
+[2026-03-12 19:29:08.452] 
+## ComfyUI-Manager: EXECUTE => ['E:\\pixel\\ComfyUI_windows_portable\\python_embeded\\python.exe', '-s', '-m', 'pip', 'install', 'opencv-python-headless[ffmpeg]']
+[2026-03-12 19:29:08.453] 
+## Execute management script for 'E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\was-ns'
+[2026-03-12 19:29:09.351]  [!] WARNING: opencv-python-headless 4.12.0.88 does not provide the extra 'ffmpeg'
+[2026-03-12 19:29:09.354]  Collecting numpy<2.3.0,>=2 (from opencv-python-headless[ffmpeg])
+[2026-03-12 19:29:10.049]    Using cached numpy-2.2.6-cp313-cp313-win_amd64.whl.metadata (60 kB)
+[2026-03-12 19:29:10.054]  Using cached numpy-2.2.6-cp313-cp313-win_amd64.whl (12.6 MB)
+[2026-03-12 19:29:10.074]  Installing collected packages: numpy
+[2026-03-12 19:29:10.542]    Attempting uninstall: numpy
+[2026-03-12 19:29:10.542]      Found existing installation: numpy 2.4.3
+[2026-03-12 19:29:10.547]      Uninstalling numpy-2.4.3:
+[2026-03-12 19:29:10.644]        Successfully uninstalled numpy-2.4.3
+[2026-03-12 19:29:10.677] [!]   WARNING: The scripts f2py.exe and numpy-config.exe are installed in 'E:\pixel\ComfyUI_windows_portable\python_embeded\Scripts' which is not on PATH.
+[2026-03-12 19:29:13.208] [!]   Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+[2026-03-12 19:29:13.209] [!] Successfully installed numpy-2.2.6
+ [2026-03-12 19:29:13.464] ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+[2026-03-12 19:29:13.465] [!] rembg 2.0.72 requires numpy<3.0.0,>=2.3.0, but you have numpy 2.2.6 which is incompatible.
+[2026-03-12 19:29:13.466] [!] 
+[2026-03-12 19:29:13.476] [!] [notice] A new release of pip is available: 25.3 -> 26.0.1
+[2026-03-12 19:29:13.477] [!] [notice] To update, run: python.exe -m pip install --upgrade pip
+[2026-03-12 19:29:13.478] 
+## ComfyUI-Manager: EXECUTE => ['E:\\pixel\\ComfyUI_windows_portable\\python_embeded\\python.exe', '-s', '-m', 'pip', 'install', 'git+https://github.com/ltdrdata/ffmpy.git']
+[2026-03-12 19:29:13.573] 
+## Execute management script for 'E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\was-ns'
+[2026-03-12 19:29:14.444]  Collecting git+https://github.com/ltdrdata/ffmpy.git
+[2026-03-12 19:29:14.444]    Cloning https://github.com/ltdrdata/ffmpy.git to c:\users\administrator\appdata\local\temp\pip-req-build-au59fiff
+[2026-03-12 19:29:14.446] [!]   Running command git clone --filter=blob:none --quiet https://github.com/ltdrdata/ffmpy.git 'C:\Users\Administrator\AppData\Local\Temp\pip-req-build-au59fiff'
+[2026-03-12 19:29:14.474]    Resolved https://github.com/ltdrdata/ffmpy.git to commit f000737698b387ffaeab7cd871b0e9185811230d
+[2026-03-12 19:29:17.027]    Installing build dependencies: started
+[2026-03-12 19:29:17.059]    Installing build dependencies: finished with status 'done'
+[2026-03-12 19:29:19.480]    Getting requirements to build wheel: started
+[2026-03-12 19:29:19.481]    Getting requirements to build wheel: finished with status 'done'
+[2026-03-12 19:29:20.026]    Preparing metadata (pyproject.toml): started
+[2026-03-12 19:29:20.029]    Preparing metadata (pyproject.toml): finished with status 'done'
+[2026-03-12 19:29:20.611]  Building wheels for collected packages: ffmpy
+[2026-03-12 19:29:20.616]    Building wheel for ffmpy (pyproject.toml): started
+[2026-03-12 19:29:20.619]    Building wheel for ffmpy (pyproject.toml): finished with status 'done'
+[2026-03-12 19:29:21.310]    Created wheel for ffmpy: filename=ffmpy-0.3.0-py3-none-any.whl size=5622 sha256=13bb093dc9dc0768f04f4b33a832476a049de714d3543d96d99aa1ac643f38f4
+[2026-03-12 19:29:21.312]    Stored in directory: C:\Users\Administrator\AppData\Local\Temp\pip-ephem-wheel-cache-yfxiwx_4\wheels\36\de\11\2adbd3f1237b8fa2812f0cb4a7afb542e6a646afdfdee33fff
+[2026-03-12 19:29:21.312]  Successfully built ffmpy
+[2026-03-12 19:29:21.315]  Installing collected packages: ffmpy
+[2026-03-12 19:29:21.645]  Successfully installed ffmpy-0.3.0
+[2026-03-12 19:29:21.683] [!] 
+[2026-03-12 19:29:21.694] [!] [notice] A new release of pip is available: 25.3 -> 26.0.1
+[2026-03-12 19:29:21.695] [!] [notice] To update, run: python.exe -m pip install --upgrade pip
+[2026-03-12 19:29:21.696] 
+## ComfyUI-Manager: EXECUTE => ['E:\\pixel\\ComfyUI_windows_portable\\python_embeded\\python.exe', '-s', '-m', 'pip', 'install', 'scikit-image>=0.20.0']
+[2026-03-12 19:29:21.899] 
+## Execute management script for 'E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\was-ns'
+[2026-03-12 19:29:22.806]          [!] 
+[2026-03-12 19:29:23.166] [!] [notice] A new release of pip is available: 25.3 -> 26.0.1
+[2026-03-12 19:29:23.167] [!] [notice] To update, run: python.exe -m pip install --upgrade pip
+[2026-03-12 19:29:23.168] 
+## ComfyUI-Manager: EXECUTE => ['E:\\pixel\\ComfyUI_windows_portable\\python_embeded\\python.exe', '-s', '-m', 'pip', 'install', 'scikit-learn']
+[2026-03-12 19:29:23.236] 
+## Execute management script for 'E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\was-ns'
+[2026-03-12 19:29:24.149]      [!] 
+[2026-03-12 19:29:24.541] [!] [notice] A new release of pip is available: 25.3 -> 26.0.1
+[2026-03-12 19:29:24.543] [!] [notice] To update, run: python.exe -m pip install --upgrade pip
+[2026-03-12 19:29:24.544] [SKIP] Downgrading pip package isn't allowed: timm (cur=1.0.24)
+[2026-03-12 19:29:24.617] 
+[ComfyUI-Manager] Startup script completed.
+[2026-03-12 19:29:24.617] #######################################################################
+[2026-03-12 19:29:24.617] 
+[2026-03-12 19:29:25.287] [ComfyUI-Manager] Restarting to reapply dependency installation.
+[2026-03-12 19:29:25.287] Command: ['"E:\\pixel\\ComfyUI_windows_portable\\python_embeded\\python.exe"', '"ComfyUI\\main.py"']
+[2026-03-12 19:29:25.288] --------------------------------------------------------------------------
+[2026-03-12 19:29:25.288] 

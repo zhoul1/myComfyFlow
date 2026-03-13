@@ -1,0 +1,217 @@
+## ComfyUI-Manager: installing dependencies done.
+[2026-03-12 19:29:27.725] ** ComfyUI startup time: 2026-03-12 19:29:27.725
+[2026-03-12 19:29:27.725] ** Platform: Windows
+[2026-03-12 19:29:27.726] ** Python version: 3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]
+[2026-03-12 19:29:27.727] ** Python executable: E:\pixel\ComfyUI_windows_portable\python_embeded\python.exe
+[2026-03-12 19:29:27.727] ** ComfyUI Path: E:\pixel\ComfyUI_windows_portable\ComfyUI
+[2026-03-12 19:29:27.728] ** ComfyUI Base Folder Path: E:\pixel\ComfyUI_windows_portable\ComfyUI
+[2026-03-12 19:29:27.728] ** User directory: E:\pixel\ComfyUI_windows_portable\ComfyUI\user
+[2026-03-12 19:29:27.728] ** ComfyUI-Manager config path: E:\pixel\ComfyUI_windows_portable\ComfyUI\user\__manager\config.ini
+[2026-03-12 19:29:27.733] ** Log path: E:\pixel\ComfyUI_windows_portable\ComfyUI\user\comfyui.log
+
+Prestartup times for custom nodes:
+[2026-03-12 19:29:29.046]    0.0 seconds: E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\rgthree-comfy
+[2026-03-12 19:29:29.046]    0.0 seconds: E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\comfyui-easy-use
+[2026-03-12 19:29:29.046]    3.0 seconds: E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\ComfyUI-Manager-main
+[2026-03-12 19:29:29.047] 
+[2026-03-12 19:29:32.100] Found comfy_kitchen backend cuda: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['apply_rope', 'apply_rope1', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'scaled_mm_nvfp4']}
+[2026-03-12 19:29:32.100] Found comfy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
+[2026-03-12 19:29:32.101] Found comfy_kitchen backend eager: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['apply_rope', 'apply_rope1', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'scaled_mm_nvfp4']}
+[2026-03-12 19:29:32.113] Checkpoint files will always be loaded safely.
+[2026-03-12 19:29:32.244] Total VRAM 8192 MB, total RAM 16312 MB
+[2026-03-12 19:29:32.244] pytorch version: 2.10.0+cu130
+[2026-03-12 19:29:32.245] Set vram state to: NORMAL_VRAM
+[2026-03-12 19:29:32.245] Device: cuda:0 NVIDIA GeForce RTX 2070 : cudaMallocAsync
+[2026-03-12 19:29:32.263] Using async weight offloading with 2 streams
+[2026-03-12 19:29:32.264] Enabled pinned memory 7340.0
+[2026-03-12 19:29:32.267] working around nvidia conv3d memory bug.
+[2026-03-12 19:29:32.514] Using pytorch attention
+[2026-03-12 19:29:37.213] DynamicVRAM support detected and enabled
+[2026-03-12 19:29:37.214] Python version: 3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]
+[2026-03-12 19:29:37.214] ComfyUI version: 0.16.4
+[2026-03-12 19:29:37.215] comfy-aimdo version: 0.2.9
+[2026-03-12 19:29:37.215] comfy-kitchen version: 0.2.7
+[2026-03-12 19:29:37.218] ComfyUI frontend version: 1.39.19
+[2026-03-12 19:29:37.219] [Prompt Server] web root: E:\pixel\ComfyUI_windows_portable\python_embeded\Lib\site-packages\comfyui_frontend_package\static
+[2026-03-12 19:29:37.220] Asset seeder disabled
+[2026-03-12 19:29:42.774] [34m[ComfyUI-Easy-Use] server: [0mv1.3.4 [92mLoaded[0m
+[2026-03-12 19:29:42.775] [34m[ComfyUI-Easy-Use] web root: [0mE:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\comfyui-easy-use\web_version/v2 [92mLoaded[0m
+[2026-03-12 19:29:42.797] ### Loading: ComfyUI-Manager (V3.39.1)
+[2026-03-12 19:29:42.797] [ComfyUI-Manager] network_mode: public
+[2026-03-12 19:29:42.798] [ComfyUI-Manager] ComfyUI per-queue preview override detected (PR #11261). Manager's preview method feature is disabled. Use ComfyUI's --preview-method CLI option or 'Settings > Execution > Live preview method'.
+[2026-03-12 19:29:43.017] ### ComfyUI Version: v0.16.4-12-g9642e440 | Released on '2026-03-11'
+[2026-03-12 19:29:43.043] (pysssss:WD14Tagger) [DEBUG] Available ORT providers: AzureExecutionProvider, CPUExecutionProvider
+[2026-03-12 19:29:43.045] (pysssss:WD14Tagger) [DEBUG] Using ORT providers: CUDAExecutionProvider, CPUExecutionProvider
+[2026-03-12 19:29:43.258] [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/alter-list.json
+[2026-03-12 19:29:43.330] [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/model-list.json
+[2026-03-12 19:29:43.366] [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/github-stats.json
+[2026-03-12 19:29:43.455] [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/extension-node-map.json
+[2026-03-12 19:29:43.533] [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/custom-node-list.json
+[2026-03-12 19:29:43.589] [92m[tinyterraNodes] [32mLoaded[0m
+[2026-03-12 19:29:44.047] 
+[2026-03-12 19:29:44.048] [92m[rgthree-comfy] Loaded 48 epic nodes. 🎉[0m
+[2026-03-12 19:29:44.048] 
+[2026-03-12 19:29:44.048] [33m[rgthree-comfy] ComfyUI's new Node 2.0 rendering may be incompatible with some rgthree-comfy nodes and features, breaking some rendering as well as losing the ability to access a node's properties (a vital part of many nodes). It also appears to run MUCH more slowly spiking CPU usage and causing jankiness and unresponsiveness, especially with large workflows. Personally I am not planning to use the new Nodes 2.0 and, unfortunately, am not able to invest the time to investigate and overhaul rgthree-comfy where needed. If you have issues when Nodes 2.0 is enabled, I'd urge you to switch it off as well and join me in hoping ComfyUI is not planning to deprecate the existing, stable canvas rendering all together.
+[0m
+[2026-03-12 19:29:45.297] [34mWAS Node Suite: [0mOpenCV Python FFMPEG support is enabled[0m
+[2026-03-12 19:29:45.297] [34mWAS Node Suite [93mWarning: [0m`ffmpeg_bin_path` is not set in `E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\was-ns\was_suite_config.json` config file. Will attempt to use system ffmpeg binaries if available.[0m
+[2026-03-12 19:29:45.947] [34mWAS Node Suite: [0mFinished.[0m [32mLoaded[0m [0m220[0m [32mnodes successfully.[0m
+[2026-03-12 19:29:45.947] 
+	[3m[93m"Art is the soul made visible."[0m[3m - George Crook[0m
+[2026-03-12 19:29:45.948] 
+[2026-03-12 19:29:45.952] 
+Import times for custom nodes:
+[2026-03-12 19:29:45.952]    0.0 seconds: E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\websocket_image_save.py
+[2026-03-12 19:29:45.952]    0.0 seconds: E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\comfy-pixel-snapper-node
+[2026-03-12 19:29:45.952]    0.0 seconds: E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\comfy-alpha_outline-magick
+[2026-03-12 19:29:45.952]    0.0 seconds: E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\ComfyUI-spritefusion-pixel-snapper-main
+[2026-03-12 19:29:45.953]    0.0 seconds: E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\comfyui-wd14-tagger
+[2026-03-12 19:29:45.953]    0.0 seconds: E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\onebuttonprompt
+[2026-03-12 19:29:45.953]    0.0 seconds: E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\rgthree-comfy
+[2026-03-12 19:29:45.953]    0.0 seconds: E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\comfyui_ipadapter_plus
+[2026-03-12 19:29:45.954]    0.2 seconds: E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\ComfyUI-Manager-main
+[2026-03-12 19:29:45.954]    0.4 seconds: E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\comfyui_tinyterranodes
+[2026-03-12 19:29:45.954]    0.5 seconds: E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\comfyui_smznodes
+[2026-03-12 19:29:45.954]    1.9 seconds: E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\was-ns
+[2026-03-12 19:29:45.954]    3.9 seconds: E:\pixel\ComfyUI_windows_portable\ComfyUI\custom_nodes\comfyui-easy-use
+[2026-03-12 19:29:45.954] 
+[2026-03-12 19:29:45.958] Context impl SQLiteImpl.
+[2026-03-12 19:29:45.958] Will assume non-transactional DDL.
+[2026-03-12 19:29:46.038] Starting server
+
+[2026-03-12 19:29:46.039] To see the GUI go to: http://127.0.0.1:8188
+[2026-03-12 19:29:48.735] FETCH ComfyRegistry Data: 5/130
+[2026-03-12 19:29:53.725] FETCH ComfyRegistry Data: 10/130
+[2026-03-12 19:29:58.273] FETCH ComfyRegistry Data: 15/130
+[2026-03-12 19:30:01.660] [DEPRECATION WARNING] Detected import of deprecated legacy API: /scripts/ui.js. This is likely caused by a custom node extension using outdated APIs. Please update your extensions or contact the extension author for an updated version.
+[2026-03-12 19:30:01.665] [DEPRECATION WARNING] Detected import of deprecated legacy API: /extensions/core/groupNode.js. This is likely caused by a custom node extension using outdated APIs. Please update your extensions or contact the extension author for an updated version.
+[2026-03-12 19:30:01.667] [DEPRECATION WARNING] Detected import of deprecated legacy API: /extensions/core/widgetInputs.js. This is likely caused by a custom node extension using outdated APIs. Please update your extensions or contact the extension author for an updated version.
+[2026-03-12 19:30:02.360] [DEPRECATION WARNING] Detected import of deprecated legacy API: /scripts/ui/components/buttonGroup.js. This is likely caused by a custom node extension using outdated APIs. Please update your extensions or contact the extension author for an updated version.
+[2026-03-12 19:30:02.367] [DEPRECATION WARNING] Detected import of deprecated legacy API: /scripts/ui/components/button.js. This is likely caused by a custom node extension using outdated APIs. Please update your extensions or contact the extension author for an updated version.
+[2026-03-12 19:30:02.935] FETCH ComfyRegistry Data: 20/130
+[2026-03-12 19:30:07.511] FETCH ComfyRegistry Data: 25/130
+[2026-03-12 19:30:11.962] FETCH ComfyRegistry Data: 30/130
+[2026-03-12 19:30:31.706] got prompt
+[2026-03-12 19:30:31.710] Failed to validate prompt for output 170:
+[2026-03-12 19:30:31.710] * (prompt):
+[2026-03-12 19:30:31.710]   - Failed to convert an input value to a INT value: edge, 60%, invalid literal for int() with base 10: '60%'
+[2026-03-12 19:30:31.710] * AlphaOutlineMagick 170:
+[2026-03-12 19:30:31.711]   - Failed to convert an input value to a INT value: edge, 60%, invalid literal for int() with base 10: '60%'
+[2026-03-12 19:30:31.711] Output will be ignored
+[2026-03-12 19:30:32.324] E:\pixel\ComfyUI_windows_portable\python_embeded\Lib\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+[2026-03-12 19:30:33.522] Cannot connect to comfyregistry.
+[2026-03-12 19:30:33.532] FETCH DATA from: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/custom-node-list.json [DONE]
+[2026-03-12 19:30:34.070] [ComfyUI-Manager] All startup tasks have been completed.
+[2026-03-12 19:30:37.275] E:\pixel\ComfyUI_windows_portable\python_embeded\Lib\site-packages\onnxruntime\capi\onnxruntime_inference_collection.py:123: UserWarning: Specified provider 'CUDAExecutionProvider' is not in available provider names.Available providers: 'AzureExecutionProvider, CPUExecutionProvider'
+  warnings.warn(
+[2026-03-12 19:30:40.454] 1girl, solo, looking_at_viewer, smile, bangs, simple_background, black_hair, white_background, dress, ribbon, twintails, closed_mouth, upper_body, choker, blunt_bangs, black_eyes, lolita_fashion, purple_bow, bonnet
+[2026-03-12 19:30:40.638] model weight dtype torch.float16, manual cast: None
+[2026-03-12 19:30:40.657] model_type EPS
+[2026-03-12 19:30:40.698] Using pytorch attention in VAE
+[2026-03-12 19:30:40.700] Using pytorch attention in VAE
+[2026-03-12 19:30:40.730] VAE load device: cuda:0, offload device: cpu, dtype: torch.float32
+[2026-03-12 19:30:40.894] CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[2026-03-12 19:30:40.896] Requested to load AutoencoderKL
+[2026-03-12 19:30:40.911] Model AutoencoderKL prepared for dynamic VRAM loading. 319MB Staged. 0 patches attached.
+[2026-03-12 19:30:41.544] Requested to load SD1ClipModel
+[2026-03-12 19:30:41.557] Model SD1ClipModel prepared for dynamic VRAM loading. 235MB Staged. 0 patches attached.
+[2026-03-12 19:30:42.489] Model SD1ClipModel prepared for dynamic VRAM loading. 235MB Staged. 0 patches attached.
+[2026-03-12 19:30:42.564] [1m[36m[EasyUse] easy ipadapterApply:[0m Using ClipVisonModel open_clip_model.safetensors
+[2026-03-12 19:30:42.567] [1m[36m[EasyUse] easy ipadapterApply:[0m Using IpAdapterModel ip-adapter-plus_sd15.safetensors
+[2026-03-12 19:30:42.572] Requested to load CLIPVisionModelProjection
+[2026-03-12 19:30:42.614] Model CLIPVisionModelProjection prepared for dynamic VRAM loading. 1210MB Staged. 0 patches attached.
+[2026-03-12 19:30:49.583] Model CLIPVisionModelProjection prepared for dynamic VRAM loading. 1210MB Staged. 0 patches attached.
+[2026-03-12 19:30:50.380] Requested to load BaseModel
+[2026-03-12 19:30:50.458] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached.
+[2026-03-12 19:30:59.343] 100%|██████████████████████████████████████████████████████████████████████████████████| 20/20 [00:03<00:00,  6.45it/s]100%|██████████████████████████████████████████████████████████████████████████████████| 20/20 [00:03<00:00,  6.24it/s]
+[2026-03-12 19:30:59.367] Model AutoencoderKL prepared for dynamic VRAM loading. 319MB Staged. 0 patches attached.
+[2026-03-12 19:31:15.713] Prompt executed in 44.00 seconds
+[2026-03-12 19:32:14.430] got prompt
+[2026-03-12 19:32:14.589] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached.
+[2026-03-12 19:32:18.053] 100%|██████████████████████████████████████████████████████████████████████████████████| 20/20 [00:03<00:00,  7.03it/s]100%|██████████████████████████████████████████████████████████████████████████████████| 20/20 [00:03<00:00,  6.11it/s]
+[2026-03-12 19:32:18.069] Model AutoencoderKL prepared for dynamic VRAM loading. 319MB Staged. 0 patches attached.
+[2026-03-12 19:32:28.099] Prompt executed in 13.66 seconds
+[2026-03-12 19:33:13.025] got prompt
+[2026-03-12 19:33:14.398] E:\pixel\ComfyUI_windows_portable\python_embeded\Lib\site-packages\onnxruntime\capi\onnxruntime_inference_collection.py:123: UserWarning: Specified provider 'CUDAExecutionProvider' is not in available provider names.Available providers: 'AzureExecutionProvider, CPUExecutionProvider'
+  warnings.warn(
+[2026-03-12 19:33:17.806] 1girl, solo, looking_at_viewer, smile, bangs, simple_background, white_background, monochrome, upper_body, flower, short_sleeves, greyscale, choker, puffy_sleeves, blunt_bangs, lolita_fashion, bonnet
+[2026-03-12 19:33:17.926] Model AutoencoderKL prepared for dynamic VRAM loading. 319MB Staged. 0 patches attached.
+[2026-03-12 19:33:18.578] Model SD1ClipModel prepared for dynamic VRAM loading. 235MB Staged. 0 patches attached.
+[2026-03-12 19:33:18.642] [1m[36m[EasyUse] easy ipadapterApply:[0m Using ClipVisonModel open_clip_model.safetensors
+[2026-03-12 19:33:18.643] [1m[36m[EasyUse] easy ipadapterApply:[0m Using IpAdapterModel ip-adapter-plus_sd15.safetensors
+[2026-03-12 19:33:18.644] Requested to load CLIPVisionModelProjection
+[2026-03-12 19:33:18.708] Model CLIPVisionModelProjection prepared for dynamic VRAM loading. 1210MB Staged. 0 patches attached.
+[2026-03-12 19:33:20.386] Model CLIPVisionModelProjection prepared for dynamic VRAM loading. 1210MB Staged. 0 patches attached.
+[2026-03-12 19:33:20.879] Requested to load BaseModel
+[2026-03-12 19:33:20.965] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached.
+[2026-03-12 19:33:24.367] 100%|██████████████████████████████████████████████████████████████████████████████████| 20/20 [00:03<00:00,  6.76it/s]100%|██████████████████████████████████████████████████████████████████████████████████| 20/20 [00:03<00:00,  5.90it/s]
+[2026-03-12 19:33:24.389] Model AutoencoderKL prepared for dynamic VRAM loading. 319MB Staged. 0 patches attached.
+[2026-03-12 19:33:34.355] Prompt executed in 21.32 seconds
+[2026-03-12 19:35:24.128] got prompt
+[2026-03-12 19:35:25.449] E:\pixel\ComfyUI_windows_portable\python_embeded\Lib\site-packages\onnxruntime\capi\onnxruntime_inference_collection.py:123: UserWarning: Specified provider 'CUDAExecutionProvider' is not in available provider names.Available providers: 'AzureExecutionProvider, CPUExecutionProvider'
+  warnings.warn(
+[2026-03-12 19:35:28.309] 1girl, solo, long_hair, looking_at_viewer, smile, bangs, simple_background, black_hair, white_background, dress, twintails, closed_mouth, upper_body, flower, short_sleeves, green_hair, choker, puffy_sleeves, blunt_bangs, black_eyes, red_flower, bonnet
+[2026-03-12 19:35:28.417] Model AutoencoderKL prepared for dynamic VRAM loading. 319MB Staged. 0 patches attached.
+[2026-03-12 19:35:29.098] Model SD1ClipModel prepared for dynamic VRAM loading. 235MB Staged. 0 patches attached.
+[2026-03-12 19:35:29.165] [1m[36m[EasyUse] easy ipadapterApply:[0m Using ClipVisonModel open_clip_model.safetensors
+[2026-03-12 19:35:29.166] [1m[36m[EasyUse] easy ipadapterApply:[0m Using IpAdapterModel ip-adapter-plus_sd15.safetensors
+[2026-03-12 19:35:29.167] Requested to load CLIPVisionModelProjection
+[2026-03-12 19:35:29.230] Model CLIPVisionModelProjection prepared for dynamic VRAM loading. 1210MB Staged. 0 patches attached.
+[2026-03-12 19:35:30.784] Model CLIPVisionModelProjection prepared for dynamic VRAM loading. 1210MB Staged. 0 patches attached.
+[2026-03-12 19:35:31.271] Requested to load BaseModel
+[2026-03-12 19:35:31.341] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached.
+[2026-03-12 19:35:34.532] 100%|██████████████████████████████████████████████████████████████████████████████████| 20/20 [00:03<00:00,  6.89it/s]100%|██████████████████████████████████████████████████████████████████████████████████| 20/20 [00:03<00:00,  6.30it/s]
+[2026-03-12 19:35:34.553] Model AutoencoderKL prepared for dynamic VRAM loading. 319MB Staged. 0 patches attached.
+[2026-03-12 19:35:44.834] Prompt executed in 20.70 seconds
+[2026-03-12 19:39:04.287] got prompt
+[2026-03-12 19:39:05.561] E:\pixel\ComfyUI_windows_portable\python_embeded\Lib\site-packages\onnxruntime\capi\onnxruntime_inference_collection.py:123: UserWarning: Specified provider 'CUDAExecutionProvider' is not in available provider names.Available providers: 'AzureExecutionProvider, CPUExecutionProvider'
+  warnings.warn(
+[2026-03-12 19:39:08.904] 1girl, solo, looking_at_viewer, smile, bangs, simple_background, black_hair, white_background, dress, ribbon, twintails, closed_mouth, upper_body, choker, blunt_bangs, black_eyes, lolita_fashion, purple_bow, bonnet
+[2026-03-12 19:39:09.017] Model AutoencoderKL prepared for dynamic VRAM loading. 319MB Staged. 0 patches attached.
+[2026-03-12 19:39:09.651] Model SD1ClipModel prepared for dynamic VRAM loading. 235MB Staged. 0 patches attached.
+[2026-03-12 19:39:09.712] [1m[36m[EasyUse] easy ipadapterApply:[0m Using ClipVisonModel open_clip_model.safetensors
+[2026-03-12 19:39:09.714] [1m[36m[EasyUse] easy ipadapterApply:[0m Using IpAdapterModel ip-adapter-plus_sd15.safetensors
+[2026-03-12 19:39:09.714] Requested to load CLIPVisionModelProjection
+[2026-03-12 19:39:09.777] Model CLIPVisionModelProjection prepared for dynamic VRAM loading. 1210MB Staged. 0 patches attached.
+[2026-03-12 19:39:11.286] Model CLIPVisionModelProjection prepared for dynamic VRAM loading. 1210MB Staged. 0 patches attached.
+[2026-03-12 19:39:11.740] Requested to load BaseModel
+[2026-03-12 19:39:11.805] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached.
+[2026-03-12 19:39:15.002] 100%|██████████████████████████████████████████████████████████████████████████████████| 20/20 [00:03<00:00,  5.96it/s]100%|██████████████████████████████████████████████████████████████████████████████████| 20/20 [00:03<00:00,  6.25it/s]
+[2026-03-12 19:39:15.021] Model AutoencoderKL prepared for dynamic VRAM loading. 319MB Staged. 0 patches attached.
+[2026-03-12 19:39:22.078] got prompt
+[2026-03-12 19:39:24.715] Prompt executed in 20.42 seconds
+[2026-03-12 19:39:25.082] E:\pixel\ComfyUI_windows_portable\python_embeded\Lib\site-packages\onnxruntime\capi\onnxruntime_inference_collection.py:123: UserWarning: Specified provider 'CUDAExecutionProvider' is not in available provider names.Available providers: 'AzureExecutionProvider, CPUExecutionProvider'
+  warnings.warn(
+[2026-03-12 19:39:27.861] 1girl, solo, looking_at_viewer, smile, bangs, simple_background, black_hair, white_background, dress, ribbon, twintails, closed_mouth, upper_body, choker, blunt_bangs, black_eyes, lolita_fashion, purple_bow, bonnet
+[2026-03-12 19:39:27.945] Model SD1ClipModel prepared for dynamic VRAM loading. 235MB Staged. 0 patches attached.
+[2026-03-12 19:39:28.069] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached.
+[2026-03-12 19:39:31.417] 100%|██████████████████████████████████████████████████████████████████████████████████| 20/20 [00:03<00:00,  6.86it/s]100%|██████████████████████████████████████████████████████████████████████████████████| 20/20 [00:03<00:00,  5.92it/s]
+[2026-03-12 19:39:31.436] Model AutoencoderKL prepared for dynamic VRAM loading. 319MB Staged. 0 patches attached.
+[2026-03-12 19:39:41.316] Prompt executed in 16.27 seconds
+[2026-03-12 19:41:48.379] got prompt
+[2026-03-12 19:41:48.509] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached.
+[2026-03-12 19:41:51.927] 100%|██████████████████████████████████████████████████████████████████████████████████| 20/20 [00:03<00:00,  5.95it/s]100%|██████████████████████████████████████████████████████████████████████████████████| 20/20 [00:03<00:00,  5.97it/s]
+[2026-03-12 19:41:51.944] Model AutoencoderKL prepared for dynamic VRAM loading. 319MB Staged. 0 patches attached.
+[2026-03-12 19:41:56.905] Prompt executed in 8.52 seconds
+[2026-03-12 19:42:20.834] got prompt
+[2026-03-12 19:42:20.980] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached.
+[2026-03-12 19:42:24.297] 100%|██████████████████████████████████████████████████████████████████████████████████| 20/20 [00:03<00:00,  7.02it/s]100%|██████████████████████████████████████████████████████████████████████████████████| 20/20 [00:03<00:00,  6.31it/s]
+[2026-03-12 19:42:24.316] Model AutoencoderKL prepared for dynamic VRAM loading. 319MB Staged. 0 patches attached.
+[2026-03-12 19:42:29.426] Prompt executed in 8.59 seconds
+[2026-03-12 19:42:53.244] got prompt
+[2026-03-12 19:42:54.358] E:\pixel\ComfyUI_windows_portable\python_embeded\Lib\site-packages\onnxruntime\capi\onnxruntime_inference_collection.py:123: UserWarning: Specified provider 'CUDAExecutionProvider' is not in available provider names.Available providers: 'AzureExecutionProvider, CPUExecutionProvider'
+  warnings.warn(
+[2026-03-12 19:42:57.219] 1girl, solo, looking_at_viewer, short_hair, bangs, shirt, hair_ornament, ribbon, hair_between_eyes, monochrome, upper_body, greyscale, hairclip, collared_shirt, sweater_vest
+[2026-03-12 19:42:57.348] Model AutoencoderKL prepared for dynamic VRAM loading. 319MB Staged. 0 patches attached.
+[2026-03-12 19:42:57.929] Model SD1ClipModel prepared for dynamic VRAM loading. 235MB Staged. 0 patches attached.
+[2026-03-12 19:42:57.986] [1m[36m[EasyUse] easy ipadapterApply:[0m Using ClipVisonModel open_clip_model.safetensors
+[2026-03-12 19:42:57.989] [1m[36m[EasyUse] easy ipadapterApply:[0m Using IpAdapterModel ip-adapter-plus_sd15.safetensors
+[2026-03-12 19:42:57.990] Requested to load CLIPVisionModelProjection
+[2026-03-12 19:42:58.051] Model CLIPVisionModelProjection prepared for dynamic VRAM loading. 1210MB Staged. 0 patches attached.
+[2026-03-12 19:42:59.511] Model CLIPVisionModelProjection prepared for dynamic VRAM loading. 1210MB Staged. 0 patches attached.
+[2026-03-12 19:42:59.959] Requested to load BaseModel
+[2026-03-12 19:43:00.030] Model BaseModel prepared for dynamic VRAM loading. 1639MB Staged. 0 patches attached.
+[2026-03-12 19:43:03.327] 100%|██████████████████████████████████████████████████████████████████████████████████| 20/20 [00:03<00:00,  6.44it/s]100%|██████████████████████████████████████████████████████████████████████████████████| 20/20 [00:03<00:00,  6.08it/s]
+[2026-03-12 19:43:03.346] Model AutoencoderKL prepared for dynamic VRAM loading. 319MB Staged. 0 patches attached.
+[2026-03-12 19:43:08.542] Prompt executed in 15.29 seconds
